@@ -1,9 +1,0 @@
-Windows RDP via GitHub Actions
-
-This project creates a temporary Windows Remote Desktop (RDP) environment using GitHub Actions. It is designed for learning, testing, automation, and educational purposes. The workflow automatically starts a Windows virtual machine, enables Remote Desktop access, and provides the connection details so you can access the system remotely.
-
-This RDP is temporary and is available only while the GitHub Actions workflow is running. After the workflow finishes or is stopped, the virtual machine and its data are deleted. It should not be used as a permanent VPS or for long-term hosting.
-
-This project is intended for developers, students, and IT learners who want to understand Windows environments, test software, practice remote administration, or experiment with automation in a cloud-based virtual machine.
-
-Please use this project responsibly and follow GitHub's Terms of Service. Do not use it for illegal activities, abuse of GitHub resources, cryptocurrency mining, spam, or any activity that violates GitHub policies.
